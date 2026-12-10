@@ -7,6 +7,8 @@ komma, he/none 17 feel free to w2i<br>
 gubo's biggest shooter
 <br><br>
 <b>limit interactions if </b> : darkship/profic | ship ishdon/hongsang | delusional fictkin/irl
+<br>
+dont spam follow
 <br><br>
  if you walk up to me i expect you to say something first
 <br><br>

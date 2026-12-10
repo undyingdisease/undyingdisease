@@ -2,11 +2,11 @@
 <img src="https://media1.tenor.com/m/csfUtP4N4OsAAAAd/chainsaw-man-aki.gif" width="300">
 
 <br>
-crow, he/none 17 feel free to w2i<br>
-✧ chainsaw man, guilty gear, lobcorp, deltarune<br>
+komma, he/none 17 feel free to w2i<br>
+✧ project moon, chainsaw man, law of talos, hlvrai + others<br>
 gubo's biggest shooter
 <br><br>
-<b>limit interactions if </b> : proficship | ship ishdon/hongsang | "fictkin/irl"
+<b>limit interactions if </b> : darkship/profic | ship ishdon/hongsang | delusional fictkin/irl
 <br><br>
  if you walk up to me i expect you to say something first
 <br><br>

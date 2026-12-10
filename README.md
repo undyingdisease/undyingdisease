@@ -4,7 +4,9 @@
 <br>
 komma, he/none 17 feel free to w2i<br>
 ✧ project moon, chainsaw man, law of talos, hlvrai + others<br>
-gubo's biggest shooter
+gubo's biggest shooter, If you talk negatively about him I don't
+<br>
+want to hear it and will block you /srs
 <br><br>
 <b>limit interactions if </b> : darkship/profic | ship ishdon/hongsang | delusional fictkin/irl
 <br>

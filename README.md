@@ -2,11 +2,11 @@
 <img src="https://media1.tenor.com/m/csfUtP4N4OsAAAAd/chainsaw-man-aki.gif" width="300">
 
 <br>
-komma, he/none 17 feel free to w2i<br>
+yisang / saint, he/it/none 17 feel free to w2i<br>
 ✧ project moon, chainsaw man, law of talos, hlvrai + others<br>
-gubo's biggest shooter, If you talk negatively about him I don't
+gubo's biggest shooter (If you talk negatively about him I don't
 <br>
-want to hear it and will block you /srs
+want to hear it and will block you /srs)
 <br><br>
 <b>limit interactions if </b> : darkship/profic | ship ishdon/hongsang | delusional fictkin/irl
 <br>
